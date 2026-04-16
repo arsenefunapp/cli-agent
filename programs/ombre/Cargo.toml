@@ -1,0 +1,21 @@
+[package]
+name = "ombre"
+version = "0.1.0"
+description = "Arsene Ombre — private x402 payment pool"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "ombre"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+idl-build = ["anchor-lang/idl-build", "serrure/idl-build"]
+
+[dependencies]
+anchor-lang = "0.30.1"
+serrure = { path = "../serrure", features = ["cpi"] }

@@ -1,0 +1,140 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Geist Sans via CDN for body font (avoids extra font install) */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --font-geist: 'DM Sans', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-geist);
+  background: #08060f;
+  overflow-x: hidden;
+}
+
+/* Subtle grain overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #08060f;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #22d3ee, #ec4899, #a855f7);
+  border-radius: 4px;
+}
+
+/* Selection */
+::selection {
+  background: #ec4899;
+  color: #08060f;
+}
+
+/* Gradient text utility */
+.text-gradient-brand {
+  background: linear-gradient(135deg, #22d3ee 0%, #ec4899 50%, #a855f7 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Wallet adapter modal overrides */
+.wallet-adapter-button {
+  background: transparent !important;
+  border-radius: 8px !important;
+  font-family: var(--font-geist) !important;
+  font-weight: 500 !important;
+  height: auto !important;
+  padding: 0.625rem 1.125rem !important;
+  font-size: 0.875rem !important;
+  line-height: 1 !important;
+  transition: all 0.2s ease !important;
+}
+
+.wallet-adapter-button-trigger {
+  background: linear-gradient(135deg, #22d3ee 0%, #ec4899 50%, #a855f7 100%) !important;
+  color: #08060f !important;
+  font-weight: 600 !important;
+}
+.wallet-adapter-button-trigger:not([disabled]):hover {
+  background: linear-gradient(135deg, #22d3ee 0%, #ec4899 50%, #a855f7 100%) !important;
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.wallet-adapter-modal-wrapper {
+  background: #110a22 !important;
+  border: 1px solid rgba(168, 85, 247, 0.3) !important;
+  border-radius: 16px !important;
+  font-family: var(--font-geist) !important;
+}
+
+.wallet-adapter-modal-title {
+  color: #f5f1e8 !important;
+  font-family: var(--font-instrument) !important;
+  font-weight: 400 !important;
+}
+
+.wallet-adapter-modal-list .wallet-adapter-button {
+  background: rgba(255,255,255,0.03) !important;
+  color: #f5f1e8 !important;
+  border: 1px solid rgba(255,255,255,0.06) !important;
+  border-radius: 10px !important;
+}
+.wallet-adapter-modal-list .wallet-adapter-button:hover {
+  background: rgba(168, 85, 247, 0.1) !important;
+  border-color: rgba(168, 85, 247, 0.4) !important;
+}
+
+.wallet-adapter-modal-button-close {
+  background: rgba(255,255,255,0.05) !important;
+}
+
+/* Hide scrollbar on mobile for cleaner look */
+@media (max-width: 768px) {
+  ::-webkit-scrollbar { width: 4px; }
+}
+
+/* Docs article typography */
+.prose-arsene { color: #d3cfc2; font-size: 15.5px; line-height: 1.75; max-width: 44rem; }
+.prose-arsene p { margin: 0 0 1.1em; }
+.prose-arsene strong { color: #f5f1e8; font-weight: 600; }
+.prose-arsene em { font-family: var(--font-instrument, 'Instrument Serif'), serif; font-style: italic; color: #f5f1e8; }
+.prose-arsene code {
+  font-family: var(--font-jetbrains, 'JetBrains Mono'), ui-monospace, monospace;
+  font-size: 0.875em;
+  background: rgba(255,255,255,0.05);
+  padding: 2px 6px;
+  border-radius: 4px;
+  color: #f5d0e3;
+  border: 1px solid rgba(255,255,255,0.06);
+}
+.prose-arsene a { color: #f5f1e8; text-decoration: underline; text-decoration-color: rgba(236,72,153,0.4); text-underline-offset: 3px; transition: text-decoration-color 0.2s; }
+.prose-arsene a:hover { text-decoration-color: rgba(236,72,153,0.9); }
+.prose-arsene h2 { margin-top: 2.25em; margin-bottom: 0.7em; }
+.prose-arsene h3 { margin-top: 1.6em; margin-bottom: 0.5em; }
+.prose-arsene ul { margin: 0 0 1.2em; padding-left: 1.3em; }
+.prose-arsene ul li { margin: 0.35em 0; }
+.prose-arsene ul li::marker { color: #a855f7; }
+.prose-arsene pre { margin: 0; }
+.prose-arsene pre code { background: transparent; border: none; padding: 0; color: inherit; font-size: 13.5px; }
+.prose-arsene .not-prose { font-family: var(--font-geist); }
