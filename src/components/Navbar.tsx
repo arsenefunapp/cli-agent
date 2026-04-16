@@ -81,10 +81,10 @@ export default function Navbar() {
 
         {/* Right: actions (desktop) */}
         <div className="hidden md:flex items-center gap-2">
-          <IconLink href="https://x.com/arsenefun" label="Twitter / X">
+          <IconLink href="https://x.com/arsenedotfun" label="Twitter / X">
             <XIcon />
           </IconLink>
-          <IconLink href="https://github.com/arsenefun" label="GitHub">
+          <IconLink href="https://github.com/arsenefunappapp" label="GitHub">
             <GithubIcon />
           </IconLink>
           <a
@@ -119,8 +119,8 @@ export default function Navbar() {
             <a href="/docs" onClick={() => setOpen(false)} className="text-smoke hover:text-cream py-1">Docs</a>
             <div className="h-px bg-white/[0.06] my-1" />
             <div className="flex items-center gap-2">
-              <IconLink href="https://x.com/arsenefun" label="X"><XIcon /></IconLink>
-              <IconLink href="https://github.com/arsenefun" label="GitHub"><GithubIcon /></IconLink>
+              <IconLink href="https://x.com/arsenedotfun" label="X"><XIcon /></IconLink>
+              <IconLink href="https://github.com/arsenefunapp" label="GitHub"><GithubIcon /></IconLink>
               <a
                 href="https://gmgn.ai"
                 target="_blank"
