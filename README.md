@@ -95,8 +95,8 @@ The block rate in the stat row shows Serrure rejecting attacks at the policy lay
 
 ## Links
 
-- Twitter / X — [x.com/arsenefun](https://x.com/arsenefun)
-- GitHub — [github.com/arsenefun](https://github.com/arsenefun)
+- Twitter / X — [x.com/arsenefun](https://x.com/arsenedotfun)
+- GitHub — [github.com/arsenefun](https://github.com/arsenefunapp)
 - Buy $ARSENE — [gmgn.ai](https://gmgn.ai)
 
 ## Deployment
